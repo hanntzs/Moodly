@@ -168,7 +168,7 @@
       @endguest
     </ul>
     <div class="small text-md-end" style="color:var(--color-text-muted); max-width:220px">
-      &copy; {{ date('Y') }} Moodly &middot; Final Project PAW Telkom University Surabaya
+      &copy; {{ date('Y') }} Moodly &middot; Raihan Danny Praditya
     </div>
   </div>
 </footer>

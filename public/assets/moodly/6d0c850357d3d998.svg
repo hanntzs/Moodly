@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Photo" clip-path="url(#clip0_0_408)">
+<rect id="Sky" width="720" height="540" fill="url(#paint0_linear_0_408)"/>
+<g id="Glow" filter="url(#filter0_f_0_408)">
+<circle cx="543.6" cy="198" r="126" fill="#FFF0D2" fill-opacity="0.35"/>
+</g>
+<circle id="Sun" cx="543.6" cy="198" r="61.2" fill="#FFF0D2"/>
+<ellipse id="Far Hill" cx="432" cy="540" rx="504" ry="234" fill="#C9845A"/>
+<ellipse id="Near Hill" cy="576" rx="468" ry="216" fill="#9C5B3A"/>
+<rect id="Ground" y="439.2" width="720" height="100.8" fill="#7A432A"/>
+</g>
+<defs>
+<filter id="filter0_f_0_408" x="393.6" y="48" width="300" height="300" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12" result="effect1_foregroundBlur_0_408"/>
+</filter>
+<linearGradient id="paint0_linear_0_408" x1="360" y1="0" x2="360" y2="540" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EFA772"/>
+<stop offset="1" stop-color="#F9E1C4"/>
+</linearGradient>
+<clipPath id="clip0_0_408">
+<rect width="720" height="540" fill="white"/>
+</clipPath>
+</defs>
+</svg>

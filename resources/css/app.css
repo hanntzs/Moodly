@@ -2,8 +2,94 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+}
+
+:root {
+    --color-bg-canvas: #fbf7f1;
+    --color-bg-subtle: #f4ede2;
+    --color-bg-surface: #ffffff;
+    --color-bg-muted: #e8ddcc;
+    --color-bg-inverse: #1e1b18;
+    --color-bg-brand: #e8613c;
+    --color-bg-brand-hover: #cc4d2b;
+    --color-bg-brand-soft: #fce3d9;
+
+    --color-text-primary: #1e1b18;
+    --color-text-secondary: #6e665d;
+    --color-text-muted: #a89f94;
+    --color-text-inverse: #fbf7f1;
+    --color-text-brand: #cc4d2b;
+
+    --color-border-default: #e8ddcc;
+    --color-border-strong: #d9cab3;
+    --color-border-brand: #e8613c;
+
+    --color-mood-cozy: #d98b5f;
+    --color-mood-sinematik: #2f6f73;
+    --color-mood-dreamy: #b9a2e0;
+    --color-mood-moody: #4a4e69;
+    --color-mood-segar: #6bbf8a;
+    --color-mood-retro: #c9a227;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-full: 999px;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--color-bg-canvas);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+}
+
+.font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-variation-settings: "SOFT" 0, "WONK" 1;
+}
+
+/* Custom Range Slider matching Moodly Figma */
+input[type="range"].moodly-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--color-bg-muted);
+    outline: none;
+    cursor: pointer;
+}
+
+input[type="range"].moodly-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 3px solid var(--color-bg-brand);
+    box-shadow: 0 2px 6px rgba(30, 27, 24, 0.18);
+    cursor: pointer;
+    transition: transform 0.12s ease;
+}
+
+input[type="range"].moodly-range::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+}
+
+input[type="range"].moodly-range::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 3px solid var(--color-bg-brand);
+    box-shadow: 0 2px 6px rgba(30, 27, 24, 0.18);
+    cursor: pointer;
 }

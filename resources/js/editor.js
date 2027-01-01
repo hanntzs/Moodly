@@ -2255,6 +2255,7 @@ async function deleteCurrentDraft() {
 function renderFullResCanvas() {
   const full = geometryCanvas(state.img, state.geo, 0);
   const fctx = full.getContext('2d', { willReadFrequently: true });
+  fctx.setTransform(1, 0, 0, 1, 0, 0);
   const imgData = fctx.getImageData(0, 0, full.width, full.height);
   applyAdjust(imgData, activeEffectiveParams());
   fctx.putImageData(imgData, 0, 0);

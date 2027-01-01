@@ -336,6 +336,9 @@ export function applyEffects(ctx, w, h, effectsInput) {
   const list = Array.isArray(effectsInput) ? effectsInput : normalizeEffectsList(effectsInput);
   if (!list.length) return;
 
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  try {
   for (const eff of list) {
     const strength = Number(eff?.strength || 0);
     if (strength <= 0) continue;
@@ -455,6 +458,9 @@ export function applyEffects(ctx, w, h, effectsInput) {
       ctx.fillRect(0, 0, w, h);
       ctx.restore();
     }
+  }
+  } finally {
+    ctx.restore();
   }
 }
 
@@ -707,9 +713,12 @@ export function geometryCanvas(img, geo, maxDim = 0) {
   const rotated = document.createElement('canvas');
   rotated.width = rw; rotated.height = rh;
   const rc = rotated.getContext('2d');
+  rc.save();
   rc.translate(rw / 2, rh / 2);
   rc.rotate(rot * Math.PI / 180);
   rc.drawImage(img, -sw / 2, -sh / 2, sw, sh);
+  rc.restore();
+  rc.setTransform(1, 0, 0, 1, 0, 0);
 
   const ratio = RATIOS[geo.ratio || 'free'];
   if (!ratio) return rotated;
@@ -2041,6 +2050,7 @@ export function applyMasks(ctx, w, h, masks = [], sourceCanvas = null) {
     lctx.drawImage(maskAlpha, 0, 0);
 
     ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.drawImage(layer, 0, 0);
     ctx.restore();
   }
@@ -2063,6 +2073,7 @@ export function drawMaskOverlay(ctx, w, h, mask, sourceCanvas = null) {
   tctx.fillRect(0, 0, w, h);
 
   ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.drawImage(tint, 0, 0);
   ctx.restore();
 }
